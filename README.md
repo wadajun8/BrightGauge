@@ -32,6 +32,13 @@
 - ノートPCの内蔵画面は、Windows 標準の仕組み（WMI）で変えます。
 - Windows 版では、Rainmeter だけではモニターと通信できないため、PowerShell の常駐プログラム（`Skin/@Resources/BrightGauge-helper.ps1`）が明るさを読み書きします。スキンとは `%APPDATA%\Rainmeter\BrightGauge\` の小さなテキストファイルでやりとりします。Windows に最初から入っている機能だけを使います。
 
+## Rainmeter とは
+
+[Rainmeter](https://www.rainmeter.net/) は、Windows のデスクトップに、時計やメーターなどの小さな部品（スキン）を置ける無料・オープンソースのソフトです。このウィジェットは、Rainmeter のスキンとして動きます。先に Rainmeter を入れておいてください。
+
+- [はじめかた（Getting Started）](https://docs.rainmeter.net/manual/getting-started/)：入れ方と基本の使い方（英語）
+- [公式マニュアル](https://docs.rainmeter.net/)：スキンの書き方（英語）
+
 ## 動く環境
 
 - Windows 10 / 11 と [Rainmeter](https://www.rainmeter.net/)
