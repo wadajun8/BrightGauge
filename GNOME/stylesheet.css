@@ -1,0 +1,28 @@
+/* BrightGauge — GNOME top bar menu */
+
+.brightgauge-panel-label {
+  font-feature-settings: "tnum";
+  padding-left: 2px;
+}
+
+.brightgauge-caps {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #a8a8a8;
+}
+
+.brightgauge-mark {
+  padding: 5px 7px;
+  border-radius: 6px;
+}
+
+.brightgauge-mark:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+/* two screens: the one being controlled */
+.brightgauge-mark-on { color: #ffffff; }
+/* two screens: the one not being controlled */
+.brightgauge-mark-off { color: #696969; }
+/* one screen: its mark only, dim */
+.brightgauge-mark-single { color: #a8a8a8; }
